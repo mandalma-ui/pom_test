@@ -1,59 +1,36 @@
-# Ignore compiled Java class files
-*.class
-
-# Ignore Eclipse and IDE project settings
+# Eclipse and build artifacts
 .classpath
 .project
 .settings/
+target/
+test-output/
 .idea/
 .vscode/
 
-# Ignore build output
-target/
-bin/
-out/
+# Logs and reports
+*.log
+*.html
+*.tmp
 
-# Ignore operating system files
+# Drivers and executables
+*.exe
+Drivers/
+
+# Screenshots and test results
+log/
+
+# OS/System files
 .DS_Store
 Thumbs.db
 desktop.ini
 
-# Ignore logs and temp files
-*.log
-*.tmp
-
-# Ignore personal/document files
+# Other unwanted formats
 *.pdf
-*.doc
 *.docx
-*.txt
 *.xlsx
 *.csv
-*.pptx
 *.zip
 *.rar
 *.7z
-
-# Ignore media/screenshots
-*.png
-*.jpg
-*.jpeg
-*.svg
-*.gif
 *.mp4
-
-# Ignore Jupyter and notebooks
 *.ipynb
-
-# Ignore accidentally added folders
-dashboard_screenshots/
-ph/
-ws/
-rough/
-
-# Ignore secrets and config
-*.key
-*.pem
-*.env
-*.yaml
-*.yml
